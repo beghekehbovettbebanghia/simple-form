@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log in or sign up</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="card">
+  <h1>Welcome</h1>
+
+  <div id="tabs" class="tabs" role="tablist">
+    <button type="button" role="tab" id="tab-login" aria-selected="true">Log in</button>
+    <button type="button" role="tab" id="tab-signup" aria-selected="false">Sign up</button>
+  </div>
+
+  <p id="msg" class="msg" role="alert" hidden></p>
+
+  <form id="login" autocomplete="on">
+    <label for="l-email">Email</label>
+    <input id="l-email" type="email" autocomplete="email" required>
+    <label for="l-pass">Password</label>
+    <input id="l-pass" type="password" autocomplete="current-password" required>
+    <button class="btn" type="submit">Log in</button>
+  </form>
+
+  <form id="signup" autocomplete="on" hidden>
+    <label for="s-name">Full name</label>
+    <input id="s-name" type="text" autocomplete="name" minlength="2" maxlength="100" required>
+    <label for="s-email">Email</label>
+    <input id="s-email" type="email" autocomplete="email" required>
+    <label for="s-pass">Password (at least 8 characters)</label>
+    <input id="s-pass" type="password" autocomplete="new-password" minlength="8" required>
+    <label for="s-pass2">Confirm password</label>
+    <input id="s-pass2" type="password" autocomplete="new-password" minlength="8" required>
+    <button class="btn" type="submit">Create account</button>
+  </form>
+
+  <section id="welcome" hidden>
+    <h2>Hello, <span id="who"></span></h2>
+    <p>You are signed in as <strong id="mail"></strong>.</p>
+    <button id="logout" class="btn" type="button">Log out</button>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
